@@ -44,7 +44,7 @@
     "must_be_logged_in": "Has d'iniciar la sessió!",
     "must_select_device": "Has de seleccionar un dispositiu!",
     "ipa_files": "Fitxers IPA",
-    "logo_alt": "logotip d'iloader"
+    "logo_alt": "logotip d'IPAForge"
   },
   "apple_id": {
     "title": "Apple ID",
@@ -75,7 +75,7 @@
     "valid_6digit": "Introdueix un codi vàlid de 6 dígits.",
     "submit": "Envia",
     "max_certs_title": "S'ha assolit el màxim de certificats",
-    "max_certs_desc": "iloader revocarà els certificats existents i en generarà un de nou.",
+    "max_certs_desc": "IPAForge revocarà els certificats existents i en generarà un de nou.",
     "hide_certificate_list": "Amaga la llista de certificats",
     "choose_what_to_revoke": "Tria què vols revocar",
     "continue": "Continua"

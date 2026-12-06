@@ -45,7 +45,7 @@
     "must_be_logged_in": "Você precisa estar logado!",
     "must_select_device": "Você precisa selecionar um dispositivo!",
     "ipa_files": "Arquivos IPA",
-    "logo_alt": "Logo do iloader"
+    "logo_alt": "Logo do IPAForge"
   },
   "apple_id": {
     "title": "Apple ID",
@@ -76,7 +76,7 @@
     "valid_6digit": "Por favor, insira um código válido de 6 dígitos.",
     "submit": "Enviar",
     "max_certs_title": "Limite de certificados atingido",
-    "max_certs_desc": "O iloader irá revogar seus certificados existentes e gerar um novo.",
+    "max_certs_desc": "O IPAForge irá revogar seus certificados existentes e gerar um novo.",
     "hide_certificate_list": "Ocultar lista de certificados",
     "choose_what_to_revoke": "Escolha o que revogar",
     "continue": "Continuar",
@@ -198,7 +198,7 @@
     "stored_rppairing_deleted_success": "Pareamento armazenado excluído com sucesso!",
     "failed_delete_stored_rppairing": "Falha ao excluir o pareamento armazenado",
     "dont_use_keyring": "Não usar o chaveiro",
-    "dont_use_keyring_message": "Isso deixa o iloader menos seguro, pois armazena arquivos de pareamento, o estado do Anisette e certificados no disco. Ative esta opção apenas se o armazenamento padrão no chaveiro não estiver funcionando e você compreender os riscos."
+    "dont_use_keyring_message": "Isso deixa o IPAForge menos seguro, pois armazena arquivos de pareamento, o estado do Anisette e certificados no disco. Ative esta opção apenas se o armazenamento padrão no chaveiro não estiver funcionando e você compreender os riscos."
   },
   "dialog": {
     "confirm": "Confirmar",
@@ -260,10 +260,10 @@
         "Tente novamente. Reiniciar o aplicativo, o computador e/ou o celular também pode ajudar."
       ],
       "admin": [
-        "Tente executar o iloader com permissões elevadas (como administrador/root)."
+        "Tente executar o IPAForge com permissões elevadas (como administrador/root)."
       ],
       "filesystem": [
-        "Certifique-se de que o iloader tem permissão para ler e gravar arquivos no seu sistema."
+        "Certifique-se de que o IPAForge tem permissão para ler e gravar arquivos no seu sistema."
       ],
       "not_enough_app_ids": [
         "Você não tem IDs de aplicativo suficientes disponíveis para instalar este aplicativo.",
@@ -281,7 +281,7 @@
   "update": {
     "new_version_available": "Uma nova versão está disponível: {{version}}. Deseja atualizar?",
     "updating": "Atualizando...",
-    "downloaded_restarting": "Atualização baixada! Reiniciando o iloader...",
+    "downloaded_restarting": "Atualização baixada! Reiniciando o IPAForge...",
     "failed_download": "Falha ao baixar a atualização: {{error}}"
   }
 }

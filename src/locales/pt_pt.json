@@ -45,7 +45,7 @@
     "must_be_logged_in": "Tem de ter sessão iniciada!",
     "must_select_device": "Tem de selecionar um dispositivo!",
     "ipa_files": "Ficheiros IPA",
-    "logo_alt": "Logótipo do iloader"
+    "logo_alt": "Logótipo do IPAForge"
   },
   "apple_id": {
     "title": "ID Apple",
@@ -76,7 +76,7 @@
     "valid_6digit": "Introduza um código válido de 6 dígitos.",
     "submit": "Enviar",
     "max_certs_title": "Número máximo de certificados atingido",
-    "max_certs_desc": "O iloader irá revogar os seus certificados existentes e gerar um novo.",
+    "max_certs_desc": "O IPAForge irá revogar os seus certificados existentes e gerar um novo.",
     "hide_certificate_list": "Ocultar lista de certificados",
     "choose_what_to_revoke": "Escolha o que pretende revogar",
     "continue": "Continuar",
@@ -198,7 +198,7 @@
     "stored_rppairing_deleted_success": "Emparelhamento guardado eliminado com sucesso!",
     "failed_delete_stored_rppairing": "Falha ao eliminar o emparelhamento guardado",
     "dont_use_keyring": "Não usar o porta-chaves",
-    "dont_use_keyring_message": "Isto torna o iloader menos seguro, pois guarda os ficheiros de emparelhamento, o estado do Anisette e os certificados no disco. Ative esta opção apenas se o armazenamento predefinido no porta-chaves não funcionar e compreender os riscos."
+    "dont_use_keyring_message": "Isto torna o IPAForge menos seguro, pois guarda os ficheiros de emparelhamento, o estado do Anisette e os certificados no disco. Ative esta opção apenas se o armazenamento predefinido no porta-chaves não funcionar e compreender os riscos."
   },
   "dialog": {
     "confirm": "Confirmar",
@@ -263,7 +263,7 @@
         "Experimente executar a app com permissões elevadas (como administrador/root)."
       ],
       "filesystem": [
-        "Certifique-se de que o iloader tem permissão para ler e escrever ficheiros no seu sistema."
+        "Certifique-se de que o IPAForge tem permissão para ler e escrever ficheiros no seu sistema."
       ],
       "not_enough_app_ids": [
         "Não tem App IDs suficientes disponíveis para instalar esta app.",

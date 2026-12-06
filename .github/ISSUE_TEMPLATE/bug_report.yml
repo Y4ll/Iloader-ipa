@@ -1,9 +1,9 @@
 name: Bug Report/Support
-description: Report a bug or get help with iloader
+description: Report a bug or get help with IPAForge
 body:
 - type: markdown
   attributes:
-    value: "Thank you for helping iloader improve! To help us track down the bug, please fill out the following information:"
+    value: "Thank you for helping IPAForge improve! To help us track down the bug, please fill out the following information:"
 - type: markdown
   attributes:
     value: "## Bug Information"
@@ -19,15 +19,15 @@ body:
   id: error
   attributes:
     label: Error message
-    description: "If this issue has an error message, click \"Copy to Clipboard\" in iloader and paste here. You can also upload screenshots, paste logs, or upload logfiles here."
+    description: "If this issue has an error message, click \"Copy to Clipboard\" in IPAForge and paste here. You can also upload screenshots, paste logs, or upload logfiles here."
     placeholder: Paste error here
 - type: checkboxes
   id: suggestions
   attributes:
-    label: "Please read and follow any suggestions iloader gives before making this issue."
-    description: iloader gives intelligent suggestions for many common errors. If you open an issue about one of these errors and did not try the suggestions, you will simply be told to follow the suggestions.
+    label: "Please read and follow any suggestions IPAForge gives before making this issue."
+    description: IPAForge gives intelligent suggestions for many common errors. If you open an issue about one of these errors and did not try the suggestions, you will simply be told to follow the suggestions.
     options:
-      - label: I followed ALL suggestions given by iloader
+      - label: I followed ALL suggestions given by IPAForge
         required: true
 - type: markdown
   attributes:
@@ -36,23 +36,23 @@ body:
   id: os
   attributes:
     label: Computer OS
-    description: What operating system is the computer you're running iloader on using and what version is it? (Windows 11, Ubuntu, etc)
+    description: What operating system is the computer you're running IPAForge on using and what version is it? (Windows 11, Ubuntu, etc)
     placeholder: Windows 11
   validations:
     required: true
 - type: input
   id: version
   attributes:
-    label: iloader version
-    description: What version of iloader are you experiencing this problem with?
+    label: IPAForge version
+    description: What version of IPAForge are you experiencing this problem with?
     placeholder: v2.0.0
   validations:
     required: true
 - type: dropdown
   id: package
   attributes:
-    label: What distribution of iloader did you download?
-    description: "Most Windows users use `.msi`. If unsure, check the extension of the file you downloaded to install iloader."
+    label: What distribution of IPAForge did you download?
+    description: "Most Windows users use `.msi`. If unsure, check the extension of the file you downloaded to install IPAForge."
     options:
       - .msi (Windows)
       - .exe (Windows)

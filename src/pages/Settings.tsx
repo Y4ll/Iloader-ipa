@@ -159,7 +159,7 @@ export const Settings = ({
                   <span
                     onClick={() =>
                       openUrl(
-                        "https://github.com/nab138/iloader?tab=readme-ov-file#translating",
+                        "https://github.com/Y4ll/Iloader-ipa#traducciones",
                       )
                     }
                     role="link"
