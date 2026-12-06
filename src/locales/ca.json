@@ -192,8 +192,7 @@
   },
   "error": {
     "title": "S'ha produït un error: {{msg}}",
-    "unknown": "Desconegut",
-    "support_message": "Si el problema persisteix, prem \"Copia al porta-retalls\" i envia l'error copiat al <discord>Discord</discord> o a una <github>incidència de GitHub</github> per rebre assistència."
+    "unknown": "Desconegut"
   },
   "update": {
     "new_version_available": "Hi ha una versió nova disponible: {{version}}. Vols actualitzar?",

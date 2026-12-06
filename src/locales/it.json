@@ -200,7 +200,6 @@
   "error": {
     "title": "Si è verificato un errore: {{msg}}",
     "unknown": "Sconosciuto",
-    "support_message": "Se il problema persiste, premi \"Copia negli appunti\" e invia l'errore copiato nel <discord>Discord</discord> o invia un'<github>issue GitHub</github> per supporto.",
     "suggestions_heading": "Suggerimenti",
     "suggestions": {
       "underage": [
@@ -240,8 +239,12 @@
         "Verifica che il dispositivo sia connesso correttamente al computer.",
         "Disconnetti e riconnetti il dispositivo. Se il problema persiste, prova un altra porta USB oppure un altro cavo."
       ],
-      "not_logged_in": ["Accedi al tuo Apple Account prima."],
-      "no_device_selected": ["Seleziona un dispositivo per continuare."],
+      "not_logged_in": [
+        "Accedi al tuo Apple Account prima."
+      ],
+      "no_device_selected": [
+        "Seleziona un dispositivo per continuare."
+      ],
       "anisette": [
         "Verifica che il computer è connesso ad Internet.",
         "Change your anisette server. Try several different servers.",

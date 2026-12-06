@@ -278,8 +278,7 @@
         "Verwijder andere gesideloade apps om ruimte vrij te maken voor deze.",
         "Verlopen apps tellen nog steeds mee voor de limiet van 3 apps."
       ]
-    },
-    "support_message": "Als het probleem aanhoudt, druk op \"Kopieer naar klembord\" en stuur de gekopieerde foutmelding naar de <discord>Discord</discord> of een <github>GitHub issue</github> voor ondersteuning."
+    }
   },
   "update": {
     "new_version_available": "Een nieuwe versie is beschikbaar: {{version}}. Wil je updaten?",

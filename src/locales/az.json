@@ -245,8 +245,12 @@
         "Cihazınızın kompüterinizə düzgün bağlandığından əmin olun.",
         "Cihazı çıxarıb yenidən qoşun. Problem davam edərsə, başqa USB port və kabel sınayın."
       ],
-      "not_logged_in": ["Əvvəlcə Apple ID-nizə daxil olun."],
-      "no_device_selected": ["Davam etməzdən əvvəl bir cihaz seçin."],
+      "not_logged_in": [
+        "Əvvəlcə Apple ID-nizə daxil olun."
+      ],
+      "no_device_selected": [
+        "Davam etməzdən əvvəl bir cihaz seçin."
+      ],
       "anisette": [
         "Kompüterinizin internetə bağlı olduğundan əmin olun.",
         "Anisette serverinizi dəyişdirin. Bir neçə fərqli server sınayın.",
@@ -274,8 +278,7 @@
         "Bu tətbiq üçün yer açmaq üçün digər sideloaded tətbiqləri silin.",
         "Vaxtı bitmiş tətbiqlər hələ də 3 tətbiq limitinə daxildir."
       ]
-    },
-    "support_message": "Problem davam edərsə, \"Buferə kopyala\" düyməsinə basın və xətanı dəstək üçün <discord>Discord</discord> serverinə və ya bir <github>GitHub issue</github>-ya göndərin."
+    }
   },
   "update": {
     "new_version_available": "Yeni versiya mövcuddur: {{version}}. Yeniləmək istəyirsinizmi?",

@@ -245,8 +245,12 @@
         "Biztosítsd, hogy a készüléked rendesen csatlakoztatva van a gépedhez.",
         "Húzd ki és csatlakoztasd újra a készüléket. Ha a probléma még mindig fennáll, próbálj egy másik USB portot vagy kábelt."
       ],
-      "not_logged_in": ["Jelentkezz be az Apple fiókoddal először."],
-      "no_device_selected": ["Válassz ki egy készüléket mielőtt folytatnád."],
+      "not_logged_in": [
+        "Jelentkezz be az Apple fiókoddal először."
+      ],
+      "no_device_selected": [
+        "Válassz ki egy készüléket mielőtt folytatnád."
+      ],
       "anisette": [
         "Biztosítsd, hogy a géped csatlakozva van az internedhez.",
         "Caseréld le az Anisette szervered. Próbálj meg másik szervereket.",
@@ -274,8 +278,7 @@
         "Törölj le egyéb sideloadolt appokat, hogy szabaduljon fel hely ennek az appnak.",
         "A lejárt alkalmazások is beleszámítanak a 3 alkalmazásos korlátba."
       ]
-    },
-    "support_message": "Ha a hiba még mindig fennáll, kattintson a \"Kimásolás a vágólap\" gombra és küldje el a kimásolt hibát <discord>Discordon</discord> vagy <github>GitHub hibában</github> támogatásért."
+    }
   },
   "update": {
     "new_version_available": "Egy új verzió elérhető: {{version}}. Akarsz frissíteni?",

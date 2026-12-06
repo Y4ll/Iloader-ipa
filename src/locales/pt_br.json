@@ -246,8 +246,12 @@
         "Certifique-se de que seu dispositivo está conectado corretamente ao computador.",
         "Desconecte e reconecte o dispositivo. Se o problema persistir, tente outra porta USB e outro cabo."
       ],
-      "not_logged_in": ["Faça login com seu Apple ID primeiro."],
-      "no_device_selected": ["Selecione um dispositivo antes de continuar."],
+      "not_logged_in": [
+        "Faça login com seu Apple ID primeiro."
+      ],
+      "no_device_selected": [
+        "Selecione um dispositivo antes de continuar."
+      ],
       "anisette": [
         "Certifique-se de que seu computador está conectado à internet.",
         "Mude seu servidor Anisette. Tente vários servidores diferentes.",
@@ -275,8 +279,7 @@
         "Exclua outros aplicativos instalados via sideload para liberar espaço para este.",
         "Aplicativos expirados ainda contam para o limite de 3 aplicativos."
       ]
-    },
-    "support_message": "Se o problema persistir, clique em \"Copiar para a área de transferência\" e envie o erro copiado para o nosso <discord>Discord</discord> ou abra uma <github>issue no GitHub</github> para receber ajuda."
+    }
   },
   "update": {
     "new_version_available": "Uma nova versão está disponível: {{version}}. Deseja atualizar?",

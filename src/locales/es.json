@@ -228,7 +228,7 @@
   "error": {
     "title": "Ocurrió un error: {{msg}}",
     "unknown": "Desconocido",
-    "support_message": "Si el problema persiste, presiona \"Copiar al portapapeles\" y envía el error copiado al <discord>Discord</discord> o a un <github>issue de GitHub</github> para recibir soporte."
+    "support_message": "Si el problema persiste, presiona \"Copiar al portapapeles\" y abre un <github>issue de GitHub</github> con el error copiado para recibir soporte."
   },
   "update": {
     "new_version_available": "Hay una nueva versión disponible: {{version}}. ¿Deseas actualizar?",

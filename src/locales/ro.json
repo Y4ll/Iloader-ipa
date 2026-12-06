@@ -245,8 +245,12 @@
         "Asigură-te că dispozitivul este conectat corect la computer.",
         "Deconectează și reconectează dispozitivul. Dacă problema persistă, încearcă un alt port USB și un alt cablu."
       ],
-      "not_logged_in": ["Autentifică-te mai întâi în Apple ID-ul tău."],
-      "no_device_selected": ["Selectează un dispozitiv înainte de a continua."],
+      "not_logged_in": [
+        "Autentifică-te mai întâi în Apple ID-ul tău."
+      ],
+      "no_device_selected": [
+        "Selectează un dispozitiv înainte de a continua."
+      ],
       "anisette": [
         "Asigură-te că computerul tău este conectat la internet.",
         "Schimbă serverul anisette. Încearcă mai multe servere diferite.",
@@ -274,8 +278,7 @@
         "Șterge alte aplicații instalate lateral pentru a elibera spațiu pentru aceasta.",
         "Aplicațiile expirate contează în continuare în limita de 3 aplicații."
       ]
-    },
-    "support_message": "Dacă problema persistă, apasă „Copiază în clipboard” și trimite eroarea copiată către <discord>Discord</discord> sau către un <github>issue GitHub</github> pentru asistență."
+    }
   },
   "update": {
     "new_version_available": "Este disponibilă o versiune nouă: {{version}}. Vrei să actualizezi?",

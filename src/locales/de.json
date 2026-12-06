@@ -192,8 +192,7 @@
   },
   "error": {
     "title": "Ein Fehler ist aufgetreten: {{msg}}",
-    "unknown": "Unbekannt",
-    "support_message": "Wenn das Problem weiterhin besteht, \"In die Zwischenablage kopieren\" drücken und den kopierten Fehler im <discord>Discord</discord> oder als <github>GitHub-Issue</github> melden."
+    "unknown": "Unbekannt"
   },
   "update": {
     "new_version_available": "Eine neue Version ist verfügbar: {{version}}. Möchtest du aktualisieren?",

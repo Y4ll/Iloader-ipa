@@ -245,8 +245,12 @@
         "Assurez-vous que votre appareil est correctement connecté à votre ordinateur.",
         "Débranchez puis rebranchez l'appareil. Si le problème persiste, essayez un autre port USB et un autre câble."
       ],
-      "not_logged_in": ["Connectez-vous d'abord à votre identifiant Apple."],
-      "no_device_selected": ["Sélectionnez un appareil avant de continuer."],
+      "not_logged_in": [
+        "Connectez-vous d'abord à votre identifiant Apple."
+      ],
+      "no_device_selected": [
+        "Sélectionnez un appareil avant de continuer."
+      ],
       "anisette": [
         "Assurez-vous que votre ordinateur est connecté à internet.",
         "Changez de serveur Anisette. Essayez plusieurs serveurs différents.",
@@ -274,8 +278,7 @@
         "Supprimez d'autres applications installées via sideload pour libérer de la place pour celle-ci.",
         "Les applications expirées comptent toujours dans la limite de 3 applications."
       ]
-    },
-    "support_message": "Si le problème persiste, appuyez sur \"Copier dans le presse-papiers\" et envoyez l'erreur copiée sur <discord>Discord</discord> ou dans un <github>ticket GitHub</github> pour obtenir de l'aide."
+    }
   },
   "update": {
     "new_version_available": "Une nouvelle version est disponible : {{version}}. Voulez-vous mettre à jour ?",

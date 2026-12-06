@@ -195,8 +195,7 @@
   },
   "error": {
     "title": "Ett fel har hänt: {{msg}}",
-    "unknown": "Okänd",
-    "support_message": "Om problemet fortsätter, tryck på \"Kopiera till urklipp\" och skicka den kopierade felet till <discord>Discord</discord> eller till <github>GitHub issue</github> för hjälp."
+    "unknown": "Okänd"
   },
   "update": {
     "new_version_available": "En ny verision är tillgängligt: {{version}}. Vill du uppdatera?",

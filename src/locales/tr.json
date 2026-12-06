@@ -278,8 +278,7 @@
         "Bu uygulamaya yer açmak için dışarıdan yüklenmiş diğer uygulamaları silin.",
         "Süresi dolmuş uygulamalar da 3 uygulama sınırına dâhildir."
       ]
-    },
-    "support_message": "Sorun devam ederse \"Panoya Kopyala\" düğmesine basın ve kopyalanan hatayı destek almak için <discord>Discord</discord>'a ya da bir <github>GitHub issue</github>'suna gönderin."
+    }
   },
   "update": {
     "new_version_available": "Yeni bir sürüm mevcut: {{version}}. Güncellemek istiyor musunuz?",

@@ -245,8 +245,12 @@
         "Pastikan perangkat Anda terhubung dengan benar ke komputer.",
         "Cabut dan sambungkan kembali perangkat. Jika masalah masih berlanjut, coba port USB dan kabel yang berbeda."
       ],
-      "not_logged_in": ["Masuk ke Apple ID Anda terlebih dahulu."],
-      "no_device_selected": ["Pilih perangkat sebelum melanjutkan."],
+      "not_logged_in": [
+        "Masuk ke Apple ID Anda terlebih dahulu."
+      ],
+      "no_device_selected": [
+        "Pilih perangkat sebelum melanjutkan."
+      ],
       "anisette": [
         "Pastikan komputer Anda terhubung ke internet.",
         "Ubah server anisette Anda. Coba beberapa server yang berbeda.",
@@ -274,8 +278,7 @@
         "Hapus aplikasi sideload lain untuk mengosongkan ruang bagi aplikasi ini.",
         "Aplikasi yang kedaluwarsa tetap dihitung dalam batas 3 aplikasi."
       ]
-    },
-    "support_message": "Jika masalah masih berlanjut, tekan \"Salin ke clipboard\" dan kirimkan kesalahan yang disalin ke <discord>Discord</discord> atau <github>isu GitHub</github> untuk mendapatkan dukungan."
+    }
   },
   "update": {
     "new_version_available": "Versi baru tersedia: {{version}}. Apakah Anda ingin memperbarui?",

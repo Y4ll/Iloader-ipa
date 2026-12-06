@@ -278,8 +278,7 @@
         "Lösch anderi per Sideloading installierte Apps, zum Platz für die App freizgeh.",
         "Abglaufeni Apps zähled immer no zum Limit vo 3 Apps."
       ]
-    },
-    "support_message": "Wenn s Problem wiiterhin besteht, drück uf „In d Zwüscheablag kopiere“ und schick de kopierti Fehler i de <discord>Discord</discord> oder als <github>GitHub-Issue</github>, zum Support z übercho."
+    }
   },
   "update": {
     "new_version_available": "Es isch e neui Version verfügbar: {{version}}. Wotsch aktualisiere?",
