@@ -249,14 +249,6 @@ export const Settings = ({
                 {t("common.copy_to_clipboard")}
               </button>
             </div>
-            <label className="settings-label">
-              {t("settings.hide_sensitive")}
-              <input
-                type="checkbox"
-                checked={hideSensitive}
-                onChange={(e) => setHideSensitive(e.target.checked)}
-              />
-            </label>
             <Dropdown
               label={t("settings.log_level")}
               labelId="log-level-label"
@@ -303,6 +295,19 @@ export const Settings = ({
           </label>
           <span className="settings-hint">
             {t("settings.dont_use_keyring_message")}
+          </span>
+        </div>
+        <div>
+          <label className="settings-label">
+            {t("settings.hide_sensitive")}
+            <input
+              type="checkbox"
+              checked={hideSensitive}
+              onChange={(e) => setHideSensitive(e.target.checked)}
+            />
+          </label>
+          <span className="settings-hint">
+            {t("settings.hide_sensitive_hint")}
           </span>
         </div>
         {/* <div>

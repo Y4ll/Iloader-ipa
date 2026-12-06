@@ -64,7 +64,19 @@
     "exporting": "Exportando IPA...",
     "export_success": "IPA exportado",
     "export_failed": "No se pudo exportar el IPA",
-    "based_on": "Basado en iloader"
+    "based_on": "Basado en iloader",
+    "ipa_tools": "Herramientas IPA",
+    "new": "NUEVO",
+    "ipa_tools_hint": "Edita antes de instalar",
+    "ipa_tools_desc": "Abre cualquier IPA y modifícalo: cambia el bundle ID o el nombre, inyecta tweaks, activa compartir archivos, quita extensiones, y exporta el resultado o instálalo.",
+    "chip_bundle": "Bundle ID",
+    "chip_name": "Nombre de la app",
+    "chip_tweaks": "Tweaks (.dylib / .framework)",
+    "chip_files": "Compartir archivos",
+    "chip_plugins": "Quitar PlugIns",
+    "chip_export": "Exportar IPA",
+    "edit_ipa": "Editar / Exportar IPA…",
+    "ipa_read_failed": "No se pudo leer el IPA"
   },
   "apple_id": {
     "title": "Apple ID",
@@ -206,7 +218,8 @@
     "warn": "Advertencia",
     "error": "Error",
     "language_hint": "Puedes ayudar con las traducciones <translation>aquí</translation>.",
-    "hide_sensitive": "Ocultar información sensible (correos, IDs de dispositivo)"
+    "hide_sensitive": "Ocultar información sensible (correos, IDs de dispositivo)",
+    "hide_sensitive_hint": "Oculta correos e IDs de dispositivo en los logs para poder compartirlos."
   },
   "dialog": {
     "confirm": "Confirmar",

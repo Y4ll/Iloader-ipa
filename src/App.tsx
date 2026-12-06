@@ -185,6 +185,43 @@ function App() {
     return () => window.removeEventListener("keydown", handler);
   }, [platform, ensureSelectedDevice, ensuredLoggedIn]);
 
+  // Choose an IPA and open the options window. `forInstall` = the user wants to
+  // install it right away (needs sign-in + device); otherwise it is only edited/exported.
+  const pickIpa = async (forInstall: boolean) => {
+    if (forInstall && (!ensuredLoggedIn() || !ensureSelectedDevice())) return;
+    const path = await openFileDialog({
+      multiple: false,
+      filters: [{ name: t("app.ipa_files"), extensions: ["ipa"] }],
+    });
+    if (!path) return;
+    try {
+      const info = await invoke<{ bundleId: string; name: string }>(
+        "read_ipa_info",
+        { appPath: path as string },
+      );
+      setBundleIdInput(info.bundleId);
+      setNameInput(info.name);
+      setFileSharing(false);
+      setRemovePlugins(false);
+      setInjectPaths([]);
+      setPendingIpa({
+        path: path as string,
+        originalBundleId: info.bundleId,
+        originalName: info.name,
+      });
+    } catch (e) {
+      console.error(e);
+      if (forInstall) {
+        // Could not read the IPA: install it unchanged.
+        startOperation(sideloadOperation, { appPath: path as string }).catch(
+          (e) => console.error(e.message),
+        );
+      } else {
+        toast.error(err(t("app.ipa_read_failed"), e as any));
+      }
+    }
+  };
+
   const buildIpaOptions = useCallback(() => {
     if (!pendingIpa) return null;
     const newId = bundleIdInput.trim();
@@ -408,41 +445,38 @@ function App() {
                   {t("app.livecontainer_sidestore_nightly")}
                 </button>
                 <button
-                  onClick={async () => {
-                    if (!ensuredLoggedIn() || !ensureSelectedDevice()) return;
-                    let path = await openFileDialog({
-                      multiple: false,
-                      filters: [
-                        { name: t("app.ipa_files"), extensions: ["ipa"] },
-                      ],
-                    });
-                    if (!path) return;
-                    try {
-                      const info = await invoke<{
-                        bundleId: string;
-                        name: string;
-                      }>("read_ipa_info", { appPath: path as string });
-                      setBundleIdInput(info.bundleId);
-                      setNameInput(info.name);
-                      setFileSharing(false);
-                      setRemovePlugins(false);
-                      setInjectPaths([]);
-                      setPendingIpa({
-                        path: path as string,
-                        originalBundleId: info.bundleId,
-                        originalName: info.name,
-                      });
-                    } catch (e) {
-                      console.error(e);
-                      // Could not read the IPA: install it unchanged.
-                      startOperation(sideloadOperation, {
-                        appPath: path as string,
-                      }).catch((e) => console.error(e.message));
-                    }
-                  }}
+                  onClick={() => pickIpa(true)}
                 >
                   {t("app.import_ipa")}
                 </button>
+              </div>
+            </GlassCard>
+          </section>
+          <section className="workspace-section">
+            <div className="section-header">
+              <p className="section-label">
+                {t("app.ipa_tools")} <span className="new-badge">{t("app.new")}</span>
+              </p>
+              <span className="section-hint">{t("app.ipa_tools_hint")}</span>
+            </div>
+            <GlassCard className="panel">
+              <p className="ipa-tools-desc">{t("app.ipa_tools_desc")}</p>
+              <div className="ipa-chips">
+                {[
+                  t("app.chip_bundle"),
+                  t("app.chip_name"),
+                  t("app.chip_tweaks"),
+                  t("app.chip_files"),
+                  t("app.chip_plugins"),
+                  t("app.chip_export"),
+                ].map((c) => (
+                  <span key={c} className="ipa-chip">
+                    {c}
+                  </span>
+                ))}
+              </div>
+              <div className="action-row single-row">
+                <button onClick={() => pickIpa(false)}>{t("app.edit_ipa")}</button>
               </div>
             </GlassCard>
           </section>
@@ -479,6 +513,7 @@ function App() {
             e.preventDefault();
             const options = buildIpaOptions();
             if (!options || !pendingIpa) return;
+            if (!ensuredLoggedIn() || !ensureSelectedDevice()) return;
             const path = pendingIpa.path;
             setPendingIpa(null);
             startOperation(sideloadOperation, {

@@ -65,7 +65,19 @@
     "exporting": "Exporting IPA...",
     "export_success": "IPA exported",
     "export_failed": "Failed to export IPA",
-    "based_on": "Based on iloader"
+    "based_on": "Based on iloader",
+    "ipa_tools": "IPA tools",
+    "new": "NEW",
+    "ipa_tools_hint": "Edit before installing",
+    "ipa_tools_desc": "Open any IPA and modify it: change the bundle ID or name, inject tweaks, enable file sharing, remove extensions, and export the result or install it.",
+    "chip_bundle": "Bundle ID",
+    "chip_name": "App name",
+    "chip_tweaks": "Tweaks (.dylib / .framework)",
+    "chip_files": "File sharing",
+    "chip_plugins": "Remove PlugIns",
+    "chip_export": "Export IPA",
+    "edit_ipa": "Edit / Export IPA…",
+    "ipa_read_failed": "Could not read the IPA"
   },
   "apple_id": {
     "title": "Apple ID",
@@ -220,7 +232,8 @@
     "failed_delete_stored_rppairing": "Failed to delete stored pairing",
     "dont_use_keyring": "Don't use keyring",
     "dont_use_keyring_message": "This makes IPAForge less secure by storing pairing files, anisette state, and certificates on disk. Enable this only if the default keyring storage doesn't work and you understand the risks.",
-    "hide_sensitive": "Hide sensitive information (emails, device IDs)"
+    "hide_sensitive": "Hide sensitive information (emails, device IDs)",
+    "hide_sensitive_hint": "Masks emails and device IDs in the logs so you can share them safely."
   },
   "dialog": {
     "confirm": "Confirm",
